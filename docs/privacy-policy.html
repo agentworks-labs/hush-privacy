@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Hush privacy policy</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1f2328;
+    --muted: #59636e;
+    --border: #d1d9e0;
+    --panel: #f6f8fa;
+    --link: #0b57d0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121417;
+      --text: #e6e8eb;
+      --muted: #a0a8b1;
+      --border: #30363d;
+      --panel: #1b1f24;
+      --link: #8ab4f8;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2rem 16px 4rem;
+  }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .25rem; }
+  h2 { font-size: 1.25rem; margin: 2.25rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: .4rem; }
+  a { color: var(--link); }
+  .meta { color: var(--muted); margin-bottom: 1.5rem; }
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+  }
+  .summary ul { margin: 0; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: .85em;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 0 .25em;
+    overflow-wrap: anywhere;
+  }
+  dl { margin: 0 0 1rem; }
+  dt { font-weight: 600; margin-top: 1rem; }
+  dd { margin: .25rem 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hush privacy policy</h1>
+  <p class="meta">Effective date: 24 November 2026<br>App: Hush (<code>com.hush.app</code>) for Android</p>
+
+  <p>Hush is a notification filter made by an independent developer. This policy explains what Hush reads, what it keeps on your phone, and how to delete it.</p>
+
+  <div class="summary">
+    <p><strong>The short version</strong></p>
+    <ul>
+      <li>Hush reads your notifications so it can sort them. It does this only on your phone.</li>
+      <li>Hush has no internet permission. It cannot send your data anywhere, and it doesn't.</li>
+      <li>Saved notifications are deleted automatically after 7 days.</li>
+      <li>The text of one-time codes (OTPs) and bank alerts is never saved.</li>
+      <li>No accounts, no ads, no analytics, no tracking.</li>
+    </ul>
+  </div>
+
+  <h2>What Hush reads</h2>
+  <p>When you turn on notification access for Hush, Android lets Hush see notifications posted by your other apps. For each notification, Hush reads:</p>
+  <ul>
+    <li>the title and text</li>
+    <li>which app posted it and the notification channel it used</li>
+    <li>the time it was posted</li>
+    <li>details Android attaches to it, such as its type (for example call, alarm or promotion), its importance, and whether it has a reply button</li>
+  </ul>
+  <p>Hush uses these to decide whether to show the notification, mute it, or hold it for your digest. Sorting is done with simple rules that run on your phone.</p>
+  <p>Hush skips notifications that have no title or text, ongoing notifications (such as music players), and notifications that are already silent. These are not saved.</p>
+
+  <h2>What Hush keeps, and where</h2>
+  <p>Everything Hush keeps is stored in a database inside the app's private storage on your phone. Other apps can't read it. Hush turns off Android app backup, so this data is not copied to your Google account or to a new phone.</p>
+  <dl>
+    <dt>Notifications</dt>
+    <dd>For each notification Hush sorts, it saves the app name, title, text, time, notification channel, and whether Hush muted it. You can see these in the Inbox screen.</dd>
+    <dt>One-time codes and bank alerts</dt>
+    <dd>If a notification looks like a one-time code or a bank alert, Hush always shows it and saves only the app name and time. The title and text are not saved. Hush recognises these by keywords such as "OTP", "verification code", "debited", "credited" and "UPI", so a message worded differently may be treated as a normal notification.</dd>
+    <dt>Digests</dt>
+    <dd>A digest is a summary of notifications Hush held back. It contains how many notifications each app sent and up to three recent notification titles.</dd>
+    <dt>Per-app counts</dt>
+    <dd>For each app and notification channel, Hush counts how many notifications it saw and how many you tapped, swiped away or cleared. This helps Hush learn which notifications you tend to ignore. These counts don't include any notification text.</dd>
+    <dt>Your settings</dt>
+    <dd>Choices you make on the Rules and Inbox screens.</dd>
+  </dl>
+
+  <h2>How long Hush keeps it</h2>
+  <ul>
+    <li><strong>Notifications:</strong> deleted automatically after 7 days. The cleanup runs once a day when your battery isn't low, so a notification can occasionally stay a little longer than 7 days.</li>
+    <li><strong>One-time codes and bank alerts:</strong> their text is never saved. The app name and time follow the same 7-day rule.</li>
+    <li><strong>Digests:</strong> deleted automatically after 7 days.</li>
+    <li><strong>Per-app counts and settings:</strong> kept until you clear Hush's storage or uninstall it, because Hush needs them to keep sorting the way you expect.</li>
+  </ul>
+
+  <h2>What Hush does not do</h2>
+  <ul>
+    <li>Hush does not collect, sell, share or transmit any data. Nothing leaves your phone.</li>
+    <li>Hush does not request the internet permission, so it has no way to connect to a server. You can confirm this on the app's Google Play page under "App permissions" or in your phone's app settings.</li>
+    <li>Hush has no accounts, ads, analytics, crash reporting or third-party tracking.</li>
+    <li>Hush does not write notification contents to the system log.</li>
+  </ul>
+
+  <h2>Permissions Hush uses</h2>
+  <dl>
+    <dt>Notification access</dt>
+    <dd>Lets Hush read and remove notifications from other apps so it can sort them. You turn this on yourself in Android settings, and you can turn it off at any time.</dd>
+    <dt>Post notifications (<code>POST_NOTIFICATIONS</code>)</dt>
+    <dd>Lets Hush show one quiet notification when your morning or evening digest is ready.</dd>
+    <dt>Run at startup (<code>RECEIVE_BOOT_COMPLETED</code>)</dt>
+    <dd>Lets Hush reschedule the digest and the daily cleanup after your phone restarts.</dd>
+    <dt>Prevent phone from sleeping (<code>WAKE_LOCK</code>)</dt>
+    <dd>Lets Android keep the phone awake briefly while a scheduled job, such as the cleanup, finishes.</dd>
+    <dt>View network connections (<code>ACCESS_NETWORK_STATE</code>)</dt>
+    <dd>Added by Android's job scheduling library (WorkManager), which uses it for jobs that wait for a network. Hush has no such jobs, and this permission only shows whether a network is available. It does not allow internet access.</dd>
+    <dt>Foreground service (<code>FOREGROUND_SERVICE</code>)</dt>
+    <dd>Also added by WorkManager. Hush does not run a foreground service.</dd>
+    <dt>List of apps with a launcher icon</dt>
+    <dd>Used only to show an app's name (for example "Swiggy" instead of its package name) next to its notifications.</dd>
+  </dl>
+
+  <h2>How to delete your data</h2>
+  <ul>
+    <li><strong>Delete everything:</strong> uninstall Hush. Android deletes all of its data.</li>
+    <li><strong>Start fresh but keep the app:</strong> go to Settings › Apps › Hush › Storage › Clear storage.</li>
+    <li><strong>Stop Hush reading notifications:</strong> go to Settings › Notifications › Device &amp; app notifications (or Notification access, depending on your phone) and turn Hush off. Data already saved is still deleted on the 7-day schedule.</li>
+  </ul>
+  <p>Because the developer never receives any of your data, there is nothing for the developer to delete on your behalf.</p>
+
+  <h2>Children</h2>
+  <p>Hush is not directed at children under 13 and does not knowingly collect data from anyone. Because no data leaves the phone, Hush collects no personal information from children or adults.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If Hush changes how it handles data, this page will be updated and the effective date above will change. If a future version ever needs to send data off your phone, this policy will be updated before that version is released, and the change will be described in the release notes.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or about Hush: <a href="mailto:paperstudio@gmail.com">paperstudio@gmail.com</a></p>
+</main>
+</body>
+</html>
